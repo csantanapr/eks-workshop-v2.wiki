@@ -13,3 +13,7 @@ Welcome to the EKS GitOps wiki!
 - [EKS Blueprints GitOps Multi-Cluster](https://github.com/aws-ia/terraform-aws-eks-blueprints/tree/argo-multi-cluster/examples/gitops/argocd-multi-cluster)
   - [EKS Blueprints GitOps Workloads](https://github.com/csantanapr/eks-blueprints-workloads/tree/argo-multi-cluster)
   - [EKS Blueprints AddOns](https://github.com/csantanapr/terraform-aws-eks-blueprints-addons/tree/argo-multi-cluster)
+- GitHub Actions
+  - [AutoMerge](https://github.com/marketplace/actions/merge-pull-requests-automerge-action)
+  - [Create PR](https://github.com/marketplace/actions/create-pull-request)
+  - [Tag/Release on Push Action](https://github.com/marketplace/actions/tag-release-on-push-action)
