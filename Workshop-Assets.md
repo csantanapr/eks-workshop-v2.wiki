@@ -5,6 +5,8 @@ Welcome to the EKS GitOps wiki!
 
 **Slides:**
 - [GitOps 101.pdf](https://github.com/csantanapr/eks-workshop-v2/files/11725126/GitOps.101.pdf)
+- [Crossplane 101.pdf](https://github.com/csantanapr/eks-workshop-v2/files/11738901/Crossplane.101.pdf)
+
 
 **Resources:**
 - GitOpsCon 2023: The Intersection of CD Gates and GitOps: A Match Made in Deployment Heaven
