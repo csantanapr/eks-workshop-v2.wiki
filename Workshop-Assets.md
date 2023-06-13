@@ -12,7 +12,9 @@ Welcome to the EKS GitOps wiki!
 - GitOpsCon 2023: The Intersection of CD Gates and GitOps: A Match Made in Deployment Heaven
   - [Video](https://youtu.be/3GPM-iE8vZg)
   - [Slides](https://static.sched.com/hosted_files/cdcongitopscon2023/ec/CD%20Gates%20in%20GitOps.pdf?_gl=1*yzhj5u*_ga*MTgyMTcxMTU0NS4xNjczNDcwMzc4*_ga_XH5XM35VHB*MTY4NjU4MzM0OC4yLjAuMTY4NjU4MzM0OC4wLjAuMA..)
-- [EKS Blueprints GitOps Multi-Cluster](https://github.com/aws-ia/terraform-aws-eks-blueprints/tree/argo-multi-cluster/examples/gitops/argocd-multi-cluster)
+- EKS Blueprints
+  - [EKS Crossplane Blueprints](https://github.com/awslabs/crossplane-on-eks)
+  - [EKS Blueprints GitOps Multi-Cluster](https://github.com/aws-ia/terraform-aws-eks-blueprints/tree/argo-multi-cluster/examples/gitops/argocd-multi-cluster)
   - [EKS Blueprints GitOps Workloads](https://github.com/csantanapr/eks-blueprints-workloads/tree/argo-multi-cluster)
   - [EKS Blueprints AddOns](https://github.com/csantanapr/terraform-aws-eks-blueprints-addons/tree/argo-multi-cluster)
 - GitHub Actions
